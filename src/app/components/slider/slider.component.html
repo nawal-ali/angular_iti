@@ -1,0 +1,19 @@
+<div class="d-flex flex-column align-items-center justify-content-center mt-5">
+    <div class="border border-3 rounded mb-5 text-center" style="height: 300px; width: 50%;">
+        <img [src]="currentImg" alt="" class="pt-4">
+    </div>
+    <div class="row">
+        <div class="col-6 col-md-3">
+            <button class="btn btn-success" (click)="handlePlay()">Play</button>
+        </div>
+        <div class="col-6 col-md-3">
+            <button class="btn btn-warning" (click)="handlePrev()">Prev</button>
+        </div>
+        <div class="col-6 col-md-3">
+            <button class="btn btn-info" (click)="handleNext()">Next</button>
+        </div>
+        <div class="col-6 col-md-3">
+            <button class="btn btn-danger" (click)="handleStop()">Stop</button>
+        </div>
+    </div>
+</div>
